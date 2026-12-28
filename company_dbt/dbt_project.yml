@@ -45,3 +45,7 @@ models:
     mart:
       +materialized: table
       +schema: mart
+
+tests:
+  company_dbt:
+    +severity: error # overrided by the custom generic test
